@@ -313,7 +313,7 @@ def main():
         ("", "[2]  India       ·  IND", MAGENTA),
     ], accent=CYAN)
     while True:
-        opt = input(f"\n  {BOLD}{CYAN}▸{RESET} {WHITE}Select region (1/2):{RESET} ").strip()
+        opt = "1"
         if opt == "1": region = "BD"; break
         if opt == "2": region = "IND"; break
         print(f"  {RED}▸ Invalid option. Choose 1 or 2.{RESET}")
@@ -323,7 +323,7 @@ def main():
         ("", "How many accounts (0 = infinite loop)", WHITE),
     ], accent=BLUE)
     while True:
-        raw = input(f"\n  {BOLD}{YELLOW}▸{RESET} {WHITE}Account count [0 = ∞]:{RESET} ").strip()
+        raw = "0"
         if raw.isdigit():
             count = int(raw); break
         print(f"  {RED}▸ Enter a number (0 for infinite).{RESET}")
